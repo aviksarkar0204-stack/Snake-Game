@@ -1,0 +1,13 @@
+# Godot-specific
+.godot/
+.import/
+.android/
+.mono/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.log

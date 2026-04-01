@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cimqd7cf6xxwr"]
+
+[ext_resource type="Script" uid="uid://bmqusjfmpjxx4" path="res://music_manager.gd" id="1_rjr7q"]
+[ext_resource type="AudioStream" uid="uid://3densybxvq07" path="res://Sound/Snake III - Main Theme.mp3" id="1_tylfe"]
+
+[node name="MusicManager" type="Node"]
+script = ExtResource("1_rjr7q")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("1_tylfe")

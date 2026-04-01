@@ -1,0 +1,46 @@
+[gd_scene load_steps=3 format=3 uid="uid://dam1je80fivoh"]
+
+[ext_resource type="Script" uid="uid://cukx14ex6ebnf" path="res://score.gd" id="1_ceanc"]
+[ext_resource type="FontFile" uid="uid://jxark4gslxss" path="res://Font/PoetsenOne-Regular.ttf" id="1_t1x8i"]
+
+[node name="Score" type="Node2D" groups=["ScoreGroup"]]
+script = ExtResource("1_ceanc")
+
+[node name="ScoreText" type="Label" parent="."]
+offset_left = 118.0
+offset_top = 6.0
+offset_right = 160.0
+offset_bottom = 83.0
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(0.219608, 0.282353, 0.0470588, 1)
+theme_override_fonts/font = ExtResource("1_t1x8i")
+theme_override_font_sizes/font_size = 35
+text = "0"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 107.0
+offset_bottom = 79.0
+theme_override_fonts/font = ExtResource("1_t1x8i")
+theme_override_font_sizes/font_size = 35
+text = "Score:"
+
+[node name="Label2" type="Label" parent="."]
+offset_left = 547.0
+offset_top = 3.0
+offset_right = 738.0
+offset_bottom = 80.0
+theme_override_fonts/font = ExtResource("1_t1x8i")
+theme_override_font_sizes/font_size = 35
+text = "High Score:"
+
+[node name="HighScoreText" type="Label" parent="."]
+offset_left = 757.0
+offset_top = 2.0
+offset_right = 797.0
+offset_bottom = 79.0
+theme_override_colors/font_color = Color(0.219608, 0.282353, 0.0470588, 1)
+theme_override_fonts/font = ExtResource("1_t1x8i")
+theme_override_font_sizes/font_size = 35
+text = "0"
